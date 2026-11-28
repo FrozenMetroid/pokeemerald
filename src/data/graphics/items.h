@@ -742,6 +742,7 @@ const u32 gItemIconPalette_MagmaEmblem[] = INCGFX_U32("graphics/items/icon_palet
 const u32 gItemIcon_OldSeaMap[] = INCGFX_U32("graphics/items/icons/old_sea_map.png", ".4bpp.lz");
 const u32 gItemIconPalette_OldSeaMap[] = INCGFX_U32("graphics/items/icon_palettes/old_sea_map.pal", ".gbapal.lz");
 
+// extra items for senate emerald
 const u32 gItemIcon_ShinyCharm[] = INCGFX_U32("graphics/items/icons/shiny_charm.png", ".4bpp.lz");
 const u32 gItemIconPalette_ShinyCharm[] = INCGFX_U32("graphics/items/icon_palettes/shiny_charm.pal", ".gbapal.lz");
 
@@ -750,3 +751,6 @@ const u32 gItemIconPalette_LinkingCord[] = INCGFX_U32("graphics/items/icon_palet
 
 const u32 gItemIcon_AbilityPod[] = INCGFX_U32("graphics/items/icons/ability_pod.png", ".4bpp.lz");
 const u32 gItemIconPalette_AbilityPod[] = INCGFX_U32("graphics/items/icon_palettes/ability_pod.pal", ".gbapal.lz");
+
+const u32 gItemIcon_PrismScale[] = INCGFX_U32("graphics/items/icons/prism_scale.png", ".4bpp.lz");
+const u32 gItemIconPalette_PrismScale[] = INCGFX_U32("graphics/items/icon_palettes/prism_scale.pal", ".gbapal.lz");

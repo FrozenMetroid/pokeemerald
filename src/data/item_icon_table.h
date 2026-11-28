@@ -129,7 +129,7 @@ const u32 *const gItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_SILVER_CAP] = {gItemIcon_SilverCap, gItemIconPalette_SilverCap},
     [ITEM_GOLD_CAP] = {gItemIcon_GoldCap, gItemIconPalette_GoldCap},
     // ????????
-    [ITEM_072] = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_PRISM_SCALE] = {gItemIcon_PrismScale, gItemIconPalette_PrismScale},
     [ITEM_073] = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_074] = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_075] = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},

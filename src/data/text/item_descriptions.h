@@ -1574,3 +1574,8 @@ static const u8 sAbilityPodDesc[] = _(
     "A pod that\n"
     "allows a POKéMON to\n"
     "change its Ability.");
+
+static const u8 sPrismScaleDesc[] = _(
+    "A scale that\n"
+    "allows certain\n"
+    "POKéMON to evolve.");

@@ -23,17 +23,31 @@ LilycoveCity_ContestLobby_EventScript_PickUpPrize::
 	msgbox LilycoveCity_ContestLobby_Text_PokemonWonWeHavePrize, MSGBOX_DEFAULT
 	switch VAR_CONTEST_PRIZE_PICKUP
 	case 4, LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAtCounter
+	case 5, LilycoveCity_ContestLobby_EventScript_GivePrismScaleAtCounter
+	case 6, LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAndPrismScaleAtCounter
 	end
 
 LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAtCounter::
 	giveitem ITEM_LUXURY_BALL
-	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NoRoomForLuxuryBallAtCounter
+LilycoveCity_ContestLobby_EventScript_EndPrizeAtCounter:
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NoRoomForPrizeAtCounter
 	setvar VAR_CONTEST_PRIZE_PICKUP, 0
 	closemessage
 	release
 	end
 
-LilycoveCity_ContestLobby_EventScript_NoRoomForLuxuryBallAtCounter::
+LilycoveCity_ContestLobby_EventScript_GivePrismScaleAtCounter:
+	giveitem ITEM_PRISM_SCALE
+	goto LilycoveCity_ContestLobby_EventScript_EndPrizeAtCounter
+
+LilycoveCity_ContestLobby_EventScript_GiveLuxuryBallAndPrismScaleAtCounter:
+	giveitem ITEM_LUXURY_BALL
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NoRoomForPrizeAtCounter
+	giveitem ITEM_PRISM_SCALE
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_ContestLobby_EventScript_NoRoomForPrizeAtCounter
+	goto LilycoveCity_ContestLobby_EventScript_EndPrizeAtCounter
+
+LilycoveCity_ContestLobby_EventScript_NoRoomForPrizeAtCounter::
 	call Common_EventScript_BagIsFull
 	msgbox LilycoveCity_ContestLobby_Text_ComeBackForPrizeLater, MSGBOX_DEFAULT
 	release
@@ -1102,7 +1116,12 @@ ContestHall_EventScript_NoRoomForLuxuryBall::
 	call Common_EventScript_BagIsFull
 	msgbox ContestHall_Text_PickUpPrizeAtCounterLater, MSGBOX_DEFAULT
 	releaseall
+	goto_if_eq VAR_CONTEST_PRIZE_PICKUP, 5, ContestHall_EventScript_NoRoomForLuxuryBallAndPrismScale
 	setvar VAR_CONTEST_PRIZE_PICKUP, 4
+	return
+
+ContestHall_EventScript_NoRoomForLuxuryBallAndPrismScale:
+	setvar VAR_CONTEST_PRIZE_PICKUP, 6
 	return
 
 ContestHall_EventScript_GiveLuxuryBall::
@@ -1124,7 +1143,30 @@ ContestHall_EventScript_ReceiveContestRibbon::
 	waitfanfare
 	special BufferContestWinnerMonName
 	msgbox ContestHall_Text_PutRibbonOnMon, MSGBOX_DEFAULT
+	goto_if_eq VAR_CONTEST_CATEGORY, CONTEST_CATEGORY_BEAUTY, ContestHall_EventScript_CheckReceivePrismScale
 	releaseall
+	return
+
+ContestHall_EventScript_CheckReceivePrismScale:
+	goto_if_unset FLAG_GOT_CONTEST_HALL_PRISM_SCALE, ContestHall_EventScript_GivePrismScale
+	releaseall
+	return
+
+ContestHall_EventScript_GivePrismScale:
+	msgbox ContestHall_Text_GivePrismScale, MSGBOX_DEFAULT
+	giveitem ITEM_PRISM_SCALE
+	goto_if_eq VAR_RESULT, FALSE, ContestHall_EventScript_NoRoomForPrismScale
+	setflag FLAG_GOT_CONTEST_HALL_PRISM_SCALE
+	msgbox ContextHall_Text_ExplainPrismScale, MSGBOX_DEFAULT
+	releaseall
+	return
+
+ContestHall_EventScript_NoRoomForPrismScale:
+	lockall
+	call Common_EventScript_BagIsFull
+	msgbox ContestHall_Text_PickUpPrizeAtCounterLater, MSGBOX_DEFAULT
+	releaseall
+	setvar VAR_CONTEST_PRIZE_PICKUP, 5
 	return
 
 ContestHall_Movement_MCWalkDown:
@@ -1756,3 +1798,15 @@ ContestHall_Text_SecondStageOfJudging:
 ContestHall_Text_LetsAppeal:
 	.string "Let's see a little enthusiasm!\n"
 	.string "Let's appeal!$"
+
+ContestHall_Text_GivePrismScale:
+	.string "Contestants that demonstrate true\n"
+	.string "BEAUTY at the Lilycove CONTEST HALL\l"
+	.string "are given this special scale.$"
+
+ContextHall_Text_ExplainPrismScale:
+	.string "This scale is loved by a certain\n"
+	.string "POKéMON that prizes BEAUTY above\l"
+	.string "all else.\p"
+	.string "If that POKéMON receives this scale,\n"
+	.string "it will surely be overjoyed.$"

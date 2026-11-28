@@ -665,848 +665,1050 @@ BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem::
 # 333 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	case 6, BattleFrontier_ExchangeServiceCorner_EventScript_KingsRock
 # 334 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_FocusBand
+	case 7, BattleFrontier_ExchangeServiceCorner_EventScript_DragonScale
 # 335 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens
+	case 8, BattleFrontier_ExchangeServiceCorner_EventScript_MetalCoat
 # 336 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	case 9, BattleFrontier_ExchangeServiceCorner_EventScript_SilverCap
+	case 9, BattleFrontier_ExchangeServiceCorner_EventScript_DeepSeaTooth
 # 337 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	case 10, BattleFrontier_ExchangeServiceCorner_EventScript_GoldCap
+	case 10, BattleFrontier_ExchangeServiceCorner_EventScript_DeepSeaScale
 # 338 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	case 11, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
+	case 11, BattleFrontier_ExchangeServiceCorner_EventScript_Upgrade
 # 339 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	case MULTI_B_PRESSED, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
+	case 12, BattleFrontier_ExchangeServiceCorner_EventScript_PrismScale
 # 340 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+	case 13, BattleFrontier_ExchangeServiceCorner_EventScript_FocusBand
 # 341 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	case 14, BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens
 # 342 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_Leftovers::
+	case 15, BattleFrontier_ExchangeServiceCorner_EventScript_SilverCap
 # 343 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmLeftovers, MSGBOX_YESNO
+	case 16, BattleFrontier_ExchangeServiceCorner_EventScript_GoldCap
 # 344 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+	case 17, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 # 345 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 12
+	case MULTI_B_PRESSED, BattleFrontier_ExchangeServiceCorner_EventScript_ClerkGoodbye
 # 346 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_LEFTOVERS
+	end
 # 347 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+
 # 348 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_Leftovers::
 # 349 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmLeftovers, MSGBOX_YESNO
 # 350 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_WhiteHerb::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 351 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmWhiteHerb, MSGBOX_YESNO
+	setvar VAR_0x8008, 12
 # 352 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+	setvar VAR_0x8009, ITEM_LEFTOVERS
 # 353 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 12
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 354 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_WHITE_HERB
+	end
 # 355 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+
 # 356 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_WhiteHerb::
 # 357 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmWhiteHerb, MSGBOX_YESNO
 # 358 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_QuickClaw::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 359 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmQuickClaw, MSGBOX_YESNO
+	setvar VAR_0x8008, 12
 # 360 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+	setvar VAR_0x8009, ITEM_WHITE_HERB
 # 361 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 12
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 362 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_QUICK_CLAW
+	end
 # 363 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+
 # 364 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_QuickClaw::
 # 365 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmQuickClaw, MSGBOX_YESNO
 # 366 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_MentalHerb::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 367 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmMentalHerb, MSGBOX_YESNO
-# 368 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
-# 369 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	setvar VAR_0x8008, 12
+# 368 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8009, ITEM_QUICK_CLAW
+# 369 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 370 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_MENTAL_HERB
+	end
 # 371 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+
 # 372 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_MentalHerb::
 # 373 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmMentalHerb, MSGBOX_YESNO
 # 374 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_Brightpowder::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 375 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrightpowder, MSGBOX_YESNO
+	setvar VAR_0x8008, 12
 # 376 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+	setvar VAR_0x8009, ITEM_MENTAL_HERB
 # 377 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 24
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 378 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_BRIGHT_POWDER
+	end
 # 379 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+
 # 380 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_Brightpowder::
 # 381 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrightpowder, MSGBOX_YESNO
 # 382 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceBand::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 383 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmChoiceBand, MSGBOX_YESNO
+	setvar VAR_0x8008, 24
 # 384 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+	setvar VAR_0x8009, ITEM_BRIGHT_POWDER
 # 385 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 24
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 386 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_CHOICE_BAND
+	end
 # 387 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+
 # 388 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_ChoiceBand::
 # 389 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmChoiceBand, MSGBOX_YESNO
 # 390 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_KingsRock::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 391 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmKingsRock, MSGBOX_YESNO
+	setvar VAR_0x8008, 24
 # 392 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+	setvar VAR_0x8009, ITEM_CHOICE_BAND
 # 393 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 24
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 394 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_KINGS_ROCK
+	end
 # 395 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+
 # 396 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_KingsRock::
 # 397 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmKingsRock, MSGBOX_YESNO
 # 398 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_FocusBand::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 399 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmFocusBand, MSGBOX_YESNO
-# 400 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
-# 401 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 24
-# 402 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_FOCUS_BAND
-# 403 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
-# 404 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
-# 405 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
-# 406 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens::
-# 407 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmScopeLens, MSGBOX_YESNO
-# 408 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
-# 409 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 24
-# 410 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_SCOPE_LENS
-# 411 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
-# 412 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
-# 413 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
-# 414 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_SilverCap::
-# 415 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmSilverCap, MSGBOX_YESNO
-# 416 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
-# 417 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	setvar VAR_0x8008, 5
-# 418 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_SILVER_CAP
-# 419 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+# 400 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8009, ITEM_KINGS_ROCK
+# 401 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
-# 420 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+# 402 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	end
-# 421 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+# 403 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
-# 422 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_GoldCap::
-# 423 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmGoldCap, MSGBOX_YESNO
-# 424 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+# 404 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_EventScript_DragonScale::
+# 405 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmDragonScale, MSGBOX_YESNO
+# 406 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
-# 425 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8008, 20
-# 426 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	setvar VAR_0x8009, ITEM_GOLD_CAP
-# 427 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+# 407 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8008, 5
+# 408 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8009, ITEM_DRAGON_SCALE
+# 409 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+# 410 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	end
+# 411 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 412 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_EventScript_MetalCoat::
+# 413 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmMetalCoat, MSGBOX_YESNO
+# 414 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+# 415 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8008, 5
+# 416 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8009, ITEM_METAL_COAT
+# 417 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+# 418 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	end
+# 419 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 420 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_EventScript_DeepSeaTooth::
+# 421 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmDeepSeaTooth, MSGBOX_YESNO
+# 422 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
+# 423 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8008, 5
+# 424 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	setvar VAR_0x8009, ITEM_DEEP_SEA_TOOTH
+# 425 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
+# 426 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	end
+# 427 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
 # 428 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+BattleFrontier_ExchangeServiceCorner_EventScript_DeepSeaScale::
 # 429 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmDeepSeaScale, MSGBOX_YESNO
 # 430 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_Man::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 431 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll, MSGBOX_NPC
+	setvar VAR_0x8008, 5
 # 432 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+	setvar VAR_0x8009, ITEM_DEEP_SEA_SCALE
 # 433 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 434 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_Sailor::
-# 435 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher, MSGBOX_NPC
-# 436 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	end
-# 437 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+# 435 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
+# 436 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_EventScript_Upgrade::
+# 437 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmUpgrade, MSGBOX_YESNO
 # 438 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_PokefanF::
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 439 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	lock
+	setvar VAR_0x8008, 5
 # 440 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant, MSGBOX_DEFAULT
+	setvar VAR_0x8009, ITEM_UP_GRADE
 # 441 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	release
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 442 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	end
 # 443 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 444 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_RichBoy::
+BattleFrontier_ExchangeServiceCorner_EventScript_PrismScale::
 # 445 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls, MSGBOX_NPC
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmPrismScale, MSGBOX_YESNO
 # 446 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	end
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 447 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	setvar VAR_0x8008, 5
 # 448 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_EventScript_Girl::
+	setvar VAR_0x8009, ITEM_PRISM_SCALE
 # 449 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	msgbox BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord, MSGBOX_NPC
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 450 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	end
 # 451 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 452 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
+BattleFrontier_ExchangeServiceCorner_EventScript_FocusBand::
 # 453 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Hello, this is the EXCHANGE SERVICE\n"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmFocusBand, MSGBOX_YESNO
 # 454 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "CORNER.\p"
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 455 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "We exchange the Battle Points you\n"
+	setvar VAR_0x8008, 24
 # 456 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "have collected for lovely prizes.\p"
+	setvar VAR_0x8009, ITEM_FOCUS_BAND
 # 457 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Please choose a prize from this list.$"
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 458 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	end
 # 459 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-@ Unused
+
 # 460 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
+BattleFrontier_ExchangeServiceCorner_EventScript_ScopeLens::
 # 461 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Please choose a prize from this list.$"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmScopeLens, MSGBOX_YESNO
 # 462 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 463 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissPoster:
+	setvar VAR_0x8008, 24
 # 464 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the KISS POSTER.\n"
+	setvar VAR_0x8009, ITEM_SCOPE_LENS
 # 465 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 466 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	end
 # 467 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissCushion:
+
 # 468 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the KISS CUSHION.\n"
+BattleFrontier_ExchangeServiceCorner_EventScript_SilverCap::
 # 469 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmSilverCap, MSGBOX_YESNO
 # 470 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 471 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmSmoochumDoll:
+	setvar VAR_0x8008, 5
 # 472 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the SMOOCHUM DOLL.\n"
+	setvar VAR_0x8009, ITEM_SILVER_CAP
 # 473 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 474 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	end
 # 475 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmTogepiDoll:
+
 # 476 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the TOGEPI DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_EventScript_GoldCap::
 # 477 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ConfirmGoldCap, MSGBOX_YESNO
 # 478 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	goto_if_eq VAR_RESULT, NO, BattleFrontier_ExchangeServiceCorner_EventScript_ChooseHoldItem
 # 479 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmMeowthDoll:
+	setvar VAR_0x8008, 20
 # 480 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the MEOWTH DOLL.\n"
+	setvar VAR_0x8009, ITEM_GOLD_CAP
 # 481 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	goto BattleFrontier_ExchangeServiceCorner_EventScript_TryPurchasePrize
 # 482 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	end
 # 483 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmClefairyDoll:
+
 # 484 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the CLEFAIRY DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_EventScript_Man::
 # 485 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll, MSGBOX_NPC
 # 486 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	end
 # 487 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmDittoDoll:
+
 # 488 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the DITTO DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_EventScript_Sailor::
 # 489 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher, MSGBOX_NPC
 # 490 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	end
 # 491 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmCyndaquilDoll:
+
 # 492 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the CYNDAQUIL DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_EventScript_PokefanF::
 # 493 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	lock
 # 494 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant, MSGBOX_DEFAULT
 # 495 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmChikoritaDoll:
+	release
 # 496 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the CHIKORITA DOLL.\n"
+	end
 # 497 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+
 # 498 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_EventScript_RichBoy::
 # 499 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmTotodileDoll:
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls, MSGBOX_NPC
 # 500 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the TOTODILE DOLL.\n"
+	end
 # 501 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+
 # 502 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_EventScript_Girl::
 # 503 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmLaprasDoll:
+	msgbox BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord, MSGBOX_NPC
 # 504 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the LAPRAS DOLL.\n"
+	end
 # 505 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+
 # 506 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_WelcomePleaseChoosePrize:
 # 507 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmSnorlaxDoll:
+	.string "Hello, this is the EXCHANGE SERVICE\n"
 # 508 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the SNORLAX DOLL.\n"
+	.string "CORNER.\p"
 # 509 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+	.string "We exchange the Battle Points you\n"
 # 510 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "have collected for lovely prizes.\p"
 # 511 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmVenusaurDoll:
+	.string "Please choose a prize from this list.$"
 # 512 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the VENUSAUR DOLL.\n"
+
 # 513 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+@ Unused
 # 514 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_PleaseChoosePrize:
 # 515 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmCharizardDoll:
+	.string "Please choose a prize from this list.$"
 # 516 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the CHARIZARD DOLL.\n"
+
 # 517 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissPoster:
 # 518 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the KISS POSTER.\n"
 # 519 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmBlastoiseDoll:
+	.string "Is that correct?$"
 # 520 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the BLASTOISE DOLL.\n"
+
 # 521 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmKissCushion:
 # 522 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the KISS CUSHION.\n"
 # 523 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmProtein:
+	.string "Is that correct?$"
 # 524 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the PROTEIN.\n"
+
 # 525 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmSmoochumDoll:
 # 526 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the SMOOCHUM DOLL.\n"
 # 527 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmCalcium:
+	.string "Is that correct?$"
 # 528 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the CALCIUM.\n"
+
 # 529 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmTogepiDoll:
 # 530 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the TOGEPI DOLL.\n"
 # 531 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmIron:
+	.string "Is that correct?$"
 # 532 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the IRON.\n"
+
 # 533 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmMeowthDoll:
 # 534 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the MEOWTH DOLL.\n"
 # 535 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmZinc:
+	.string "Is that correct?$"
 # 536 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the ZINC.\n"
+
 # 537 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmClefairyDoll:
 # 538 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the CLEFAIRY DOLL.\n"
 # 539 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmCarbos:
+	.string "Is that correct?$"
 # 540 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the CARBOS.\n"
+
 # 541 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmDittoDoll:
 # 542 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the DITTO DOLL.\n"
 # 543 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmHPUp:
+	.string "Is that correct?$"
 # 544 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the HP UP.\n"
+
 # 545 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmCyndaquilDoll:
 # 546 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the CYNDAQUIL DOLL.\n"
 # 547 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrightpowder:
+	.string "Is that correct?$"
 # 548 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the BRIGHTPOWDER.\n"
+
 # 549 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmChikoritaDoll:
 # 550 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the CHIKORITA DOLL.\n"
 # 551 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmWhiteHerb:
+	.string "Is that correct?$"
 # 552 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the WHITE HERB.\n"
+
 # 553 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmTotodileDoll:
 # 554 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the TOTODILE DOLL.\n"
 # 555 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmQuickClaw:
+	.string "Is that correct?$"
 # 556 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the QUICK CLAW.\n"
+
 # 557 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmLaprasDoll:
 # 558 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the LAPRAS DOLL.\n"
 # 559 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmMentalHerb:
+	.string "Is that correct?$"
 # 560 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the MENTAL HERB.\n"
+
 # 561 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmSnorlaxDoll:
 # 562 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the SNORLAX DOLL.\n"
 # 563 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmChoiceBand:
+	.string "Is that correct?$"
 # 564 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the CHOICE BAND.\n"
+
 # 565 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmVenusaurDoll:
 # 566 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the VENUSAUR DOLL.\n"
 # 567 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmKingsRock:
+	.string "Is that correct?$"
 # 568 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the KING'S ROCK.\n"
+
 # 569 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmCharizardDoll:
 # 570 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the CHARIZARD DOLL.\n"
 # 571 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmFocusBand:
+	.string "Is that correct?$"
 # 572 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the FOCUS BAND.\n"
+
 # 573 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmBlastoiseDoll:
 # 574 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the BLASTOISE DOLL.\n"
 # 575 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmScopeLens:
+	.string "Is that correct?$"
 # 576 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the SCOPE LENS.\n"
+
 # 577 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmProtein:
 # 578 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the PROTEIN.\n"
 # 579 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmLeftovers:
+	.string "Is that correct?$"
 # 580 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the LEFTOVERS.\n"
+
 # 581 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmCalcium:
 # 582 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the CALCIUM.\n"
 # 583 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmSilverCap:
+	.string "Is that correct?$"
 # 584 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the SILVER CAP.\n"
+
 # 585 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Is that correct?$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmIron:
 # 586 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the IRON.\n"
 # 587 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ConfirmGoldCap:
-# 588 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You've chosen the GOLD CAP.\n"
-# 589 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "Is that correct?$"
+# 588 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 589 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmZinc:
 # 590 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the ZINC.\n"
 # 591 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
+	.string "Is that correct?$"
 # 592 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Thank you!\n"
+
 # 593 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "We'll send it to your PC at home.$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmCarbos:
 # 594 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the CARBOS.\n"
 # 595 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
+	.string "Is that correct?$"
 # 596 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Here is your prize!$"
+
 # 597 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmHPUp:
 # 598 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
+	.string "You've chosen the HP UP.\n"
 # 599 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "I'm so sorry…\n"
+	.string "Is that correct?$"
 # 600 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You don't have enough Battle Points…$"
+
 # 601 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmBrightpowder:
 # 602 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
+	.string "You've chosen the BRIGHTPOWDER.\n"
 # 603 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "I'm so sorry…\n"
+	.string "Is that correct?$"
 # 604 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Your PC appears to be full…$"
+
 # 605 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmWhiteHerb:
 # 606 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
+	.string "You've chosen the WHITE HERB.\n"
 # 607 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "I'm so sorry…\n"
+	.string "Is that correct?$"
 # 608 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You don't have space to hold it…$"
+
 # 609 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmQuickClaw:
 # 610 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
+	.string "You've chosen the QUICK CLAW.\n"
 # 611 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Thank you very much.\p"
+	.string "Is that correct?$"
 # 612 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Please visit us when you have\n"
+
 # 613 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "saved up Battle Points.$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmMentalHerb:
 # 614 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the MENTAL HERB.\n"
 # 615 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
+	.string "Is that correct?$"
 # 616 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Oh, they're so nice!\n"
+
 # 617 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "I wish I had them!\l"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmChoiceBand:
 # 618 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Cute cushions!\l"
+	.string "You've chosen the CHOICE BAND.\n"
 # 619 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Big plush DOLLS!\l"
+	.string "Is that correct?$"
 # 620 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Little plush DOLLS!\l"
+
 # 621 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "I wish I had them all!$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmKingsRock:
 # 622 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the KING'S ROCK.\n"
 # 623 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
+	.string "Is that correct?$"
 # 624 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Leave it to your mommy!\p"
+
 # 625 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "If it's anything you want, I'll go\n"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmDragonScale:
 # 626 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "through anything to get it, honey!$"
+	.string "You've chosen the DRAGON SCALE.\n"
 # 627 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Is that correct?$"
 # 628 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
+
 # 629 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "If I can get hold of the items here,\n"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmMetalCoat:
 # 630 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "my POKéMON will get tougher.\p"
+	.string "You've chosen the METAL COAT.\n"
 # 631 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "You bet they will!\n"
+	.string "Is that correct?$"
 # 632 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "No question about it!$"
+
 # 633 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmDeepSeaTooth:
 # 634 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
+	.string "You've chosen the DEEP SEA TOOTH.\n"
 # 635 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Hah?\n"
+	.string "Is that correct?$"
 # 636 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "What are you gawking at?\p"
+
 # 637 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "I don't like you staring at my plush\n"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmDeepSeaScale:
 # 638 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "doll like that.\p"
+	.string "You've chosen the DEEP SEA SCALE.\n"
 # 639 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "If you want it, go get one yourself!\n"
+	.string "Is that correct?$"
 # 640 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Isn't that right, SMOOCHUM?$"
+
 # 641 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmUpgrade:
 # 642 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
+	.string "You've chosen the UPGRADE.\n"
 # 643 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Did you know?\p"
+	.string "Is that correct?$"
 # 644 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "If you stretch your record at any of\n"
+
 # 645 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "the BATTLE facilities, they start\l"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmPrismScale:
 # 646 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "giving you more and more Battle Points.$"
+	.string "You've chosen the PRISM SCALE.\n"
 # 647 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Is that correct?$"
 # 648 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
+
 # 649 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A large poster with a SMOOCHUM print.$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmFocusBand:
 # 650 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the FOCUS BAND.\n"
 # 651 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
+	.string "Is that correct?$"
 # 652 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A SMOOCHUM cushion.\n"
+
 # 653 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmScopeLens:
 # 654 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the SCOPE LENS.\n"
 # 655 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
+	.string "Is that correct?$"
 # 656 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A SMOOCHUM DOLL.\n"
+
 # 657 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmLeftovers:
 # 658 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the LEFTOVERS.\n"
 # 659 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
+	.string "Is that correct?$"
 # 660 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A TOGEPI DOLL.\n"
+
 # 661 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmSilverCap:
 # 662 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the SILVER CAP.\n"
 # 663 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
+	.string "Is that correct?$"
 # 664 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A MEOWTH DOLL.\n"
+
 # 665 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+BattleFrontier_ExchangeServiceCorner_Text_ConfirmGoldCap:
 # 666 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You've chosen the GOLD CAP.\n"
 # 667 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
+	.string "Is that correct?$"
 # 668 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A CLEFAIRY DOLL.\n"
+
 # 669 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+BattleFrontier_ExchangeServiceCorner_Text_WellSendItToPC:
 # 670 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Thank you!\n"
 # 671 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
+	.string "We'll send it to your PC at home.$"
 # 672 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A DITTO DOLL.\n"
+
 # 673 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+BattleFrontier_ExchangeServiceCorner_Text_HereIsYourPrize:
 # 674 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Here is your prize!$"
 # 675 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
+
 # 676 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A CYNDAQUIL DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveEnoughPoints:
 # 677 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+	.string "I'm so sorry…\n"
 # 678 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You don't have enough Battle Points…$"
 # 679 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
+
 # 680 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A CHIKORITA DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_Text_PCIsFull:
 # 681 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+	.string "I'm so sorry…\n"
 # 682 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Your PC appears to be full…$"
 # 683 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
+
 # 684 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A TOTODILE DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_Text_DontHaveSpaceToHoldIt:
 # 685 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+	.string "I'm so sorry…\n"
 # 686 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "You don't have space to hold it…$"
 # 687 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
+
 # 688 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A large DOLL.\n"
+BattleFrontier_ExchangeServiceCorner_Text_ThankYouVisitWithPoints:
 # 689 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Place it on a mat or a desk.$"
+	.string "Thank you very much.\p"
 # 690 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Please visit us when you have\n"
 # 691 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
+	.string "saved up Battle Points.$"
 # 692 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat ATTACK of one\n"
+
 # 693 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+BattleFrontier_ExchangeServiceCorner_Text_WishIHadAllDolls:
 # 694 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Oh, they're so nice!\n"
 # 695 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
+	.string "I wish I had them!\l"
 # 696 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat SP. ATK of one\n"
+	.string "Cute cushions!\l"
 # 697 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+	.string "Big plush DOLLS!\l"
 # 698 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Little plush DOLLS!\l"
 # 699 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
+	.string "I wish I had them all!$"
 # 700 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat DEFENSE of one\n"
+
 # 701 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+BattleFrontier_ExchangeServiceCorner_Text_GetYouAnythingYouWant:
 # 702 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Leave it to your mommy!\p"
 # 703 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
+	.string "If it's anything you want, I'll go\n"
 # 704 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat SP. DEF of one\n"
+	.string "through anything to get it, honey!$"
 # 705 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+
 # 706 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ItemsWillGetMonTougher:
 # 707 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
+	.string "If I can get hold of the items here,\n"
 # 708 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the stat SPEED of one\n"
+	.string "my POKéMON will get tougher.\p"
 # 709 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON.$"
+	.string "You bet they will!\n"
 # 710 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "No question about it!$"
 # 711 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
+
 # 712 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises the HP of one POKéMON.$"
+BattleFrontier_ExchangeServiceCorner_Text_GoGetYourOwnDoll:
 # 713 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "Hah?\n"
 # 714 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
+	.string "What are you gawking at?\p"
 # 715 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that gradually restores\n"
+	.string "I don't like you staring at my plush\n"
 # 716 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "HP in battle.$"
+	.string "doll like that.\p"
 # 717 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "If you want it, go get one yourself!\n"
 # 718 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
+	.string "Isn't that right, SMOOCHUM?$"
 # 719 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that restores any\n"
-# 720 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "lowered stat.$"
-# 721 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
+# 720 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_MoreBattlePointsForRecord:
+# 721 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Did you know?\p"
 # 722 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
+	.string "If you stretch your record at any of\n"
 # 723 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that occasionally allows\n"
+	.string "the BATTLE facilities, they start\l"
 # 724 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "the first strike.$"
+	.string "giving you more and more Battle Points.$"
 # 725 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
 # 726 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
+BattleFrontier_ExchangeServiceCorner_Text_KissPosterDesc::
 # 727 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that snaps POKéMON out\n"
+	.string "A large poster with a SMOOCHUM print.$"
 # 728 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "of infatuation.$"
+
 # 729 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_KissCushionDesc::
 # 730 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
+	.string "A SMOOCHUM cushion.\n"
 # 731 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that casts a glare to\n"
+	.string "Place it on a mat or a desk.$"
 # 732 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "reduce accuracy.$"
+
 # 733 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_SmoochumDollDesc::
 # 734 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
+	.string "A SMOOCHUM DOLL.\n"
 # 735 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "Raises a move's power, but permits\n"
+	.string "Place it on a mat or a desk.$"
 # 736 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "only that move.$"
+
 # 737 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_TogepiDollDesc::
 # 738 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
+	.string "A TOGEPI DOLL.\n"
 # 739 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that may cause flinching\n"
+	.string "Place it on a mat or a desk.$"
 # 740 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "when the foe is hit.$"
+
 # 741 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_MeowthDollDesc::
 # 742 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
+	.string "A MEOWTH DOLL.\n"
 # 743 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that occasionally\n"
+	.string "Place it on a mat or a desk.$"
 # 744 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "prevents fainting.$"
+
 # 745 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_ClefairyDollDesc::
 # 746 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
+	.string "A CLEFAIRY DOLL.\n"
 # 747 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that raises the\n"
+	.string "Place it on a mat or a desk.$"
 # 748 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "critical-hit rate.$"
+
 # 749 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+BattleFrontier_ExchangeServiceCorner_Text_DittoDollDesc::
 # 750 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_SilverCapDesc::
+	.string "A DITTO DOLL.\n"
 # 751 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A valuable cap that is sought\n"
+	.string "Place it on a mat or a desk.$"
 # 752 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "after by collectors.$"
-# 753 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
+# 753 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_CyndaquilDollDesc::
 # 754 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_GoldCapDesc::
+	.string "A CYNDAQUIL DOLL.\n"
 # 755 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A valuable cap that is sought\n"
+	.string "Place it on a mat or a desk.$"
 # 756 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 757 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_ChikoritaDollDesc::
+# 758 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A CHIKORITA DOLL.\n"
+# 759 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Place it on a mat or a desk.$"
+# 760 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 761 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_TotodileDollDesc::
+# 762 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A TOTODILE DOLL.\n"
+# 763 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Place it on a mat or a desk.$"
+# 764 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 765 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_LargeDollDesc::
+# 766 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A large DOLL.\n"
+# 767 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Place it on a mat or a desk.$"
+# 768 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 769 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_ProteinDesc::
+# 770 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Raises the stat ATTACK of one\n"
+# 771 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "POKéMON.$"
+# 772 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 773 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_CalciumDesc::
+# 774 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Raises the stat SP. ATK of one\n"
+# 775 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "POKéMON.$"
+# 776 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 777 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_IronDesc::
+# 778 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Raises the stat DEFENSE of one\n"
+# 779 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "POKéMON.$"
+# 780 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 781 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_ZincDesc::
+# 782 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Raises the stat SP. DEF of one\n"
+# 783 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "POKéMON.$"
+# 784 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 785 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_CarbosDesc::
+# 786 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Raises the stat SPEED of one\n"
+# 787 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "POKéMON.$"
+# 788 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 789 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_HPUpDesc::
+# 790 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Raises the HP of one POKéMON.$"
+# 791 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 792 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_LeftoversDesc::
+# 793 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that gradually restores\n"
+# 794 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "HP in battle.$"
+# 795 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 796 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_WhiteHerbDesc::
+# 797 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that restores any\n"
+# 798 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "lowered stat.$"
+# 799 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 800 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_QuickClawDesc::
+# 801 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that occasionally allows\n"
+# 802 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "the first strike.$"
+# 803 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 804 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_MentalHerbDesc::
+# 805 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that snaps POKéMON out\n"
+# 806 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "of infatuation.$"
+# 807 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 808 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_BrightpowderDesc::
+# 809 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that casts a glare to\n"
+# 810 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "reduce accuracy.$"
+# 811 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 812 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_ChoiceBandDesc::
+# 813 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "Raises a move's power, but permits\n"
+# 814 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "only that move.$"
+# 815 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 816 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_KingsRockDesc::
+# 817 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that may cause flinching\n"
+# 818 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "when the foe is hit.$"
+# 819 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 820 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_DragonScaleDesc::
+# 821 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A strange scale held by\n"
+# 822 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "DRAGON-type POKéMON.$"
+# 823 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 824 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_MetalCoatDesc::
+# 825 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that raises the power\n"
+# 826 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "of STEEL-type moves.$"
+# 827 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 828 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_DeepSeaToothDesc::
+# 829 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that raises the\n"
+# 830 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "SP. ATK of CLAMPERL.$"
+# 831 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 832 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_DeepSeaScaleDesc::
+# 833 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that raises the\n"
+# 834 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "SP. DEF of CLAMPERL.$"
+# 835 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 836 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_UpgradeDesc::
+# 837 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A peculiar box made by SILPH CO.$"
+# 838 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 839 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_PrismScaleDesc::
+# 840 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A scale that allows certain\n"
+# 841 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "POKéMON to evolve.$"
+# 842 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 843 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
+# 844 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that occasionally\n"
+# 845 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "prevents fainting.$"
+# 846 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 847 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
+# 848 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A hold item that raises the\n"
+# 849 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "critical-hit rate.$"
+# 850 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 851 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_SilverCapDesc::
+# 852 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A valuable cap that is sought\n"
+# 853 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "after by collectors.$"
+# 854 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 855 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_GoldCapDesc::
+# 856 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A valuable cap that is sought\n"
+# 857 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "after by collectors.$"

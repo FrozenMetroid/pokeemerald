@@ -45,6 +45,8 @@ All credits for the decompilation efforts lie with the contributors of pokeemera
 - Sandstorm
   - Gives Rock-types a 50% special defense boost
 - Items are restored at the end of battle, except for Berries and Mail (if the latter can even be removed in the first place)
+- Wild Pokémon are generated with random moves from their learnsets, not the four most recent, for some added variety and realism
+  - Static encounters, such as Groudon and Kyogre, have moves manually defined so that they do not start the battle with different moves each time
 
 ### Moves
 - Air Cutter: BP increased from 55 to 65
@@ -65,6 +67,30 @@ All credits for the decompilation efforts lie with the contributors of pokeemera
 ### Pokémon
 - Stats for almost every Pokémon have been changed to buff weaker choices
 - Learnsets for almost every Pokémon have also been changed to make every choice viable and to give easier access to STAB attacks (looking at you Lombre and Nuzleaf)
+- Evolution changes:
+  - Feebas
+    - Can now evolve with high Beauty OR by holding a Prism Scale and leveling up
+  - Slowpoke, Scyther, Onix, Seadra, Poliwhirl, Porygon, Feebas, and Clamperl
+    - Now evolve by holding their respective items and leveling up
+  - Various Pokémon's evolution levels have been changed:
+    - Venonat -> Venomoth: 31 -> 26
+    - Ponyta -> Rapidash: 40 -> 30
+    - Slowpoke -> Slowbro: 37 -> 32
+    - Grimer -> Muk: 38 -> 35
+    - Rhyhorn -> Rhydon: 42 -> 38
+    - Goldeen -> Seaking: 33 -> 30
+    - Omanyte -> Omastar: 40 -> 35
+    - Kabuto -> Kabutops: 40 -> 35
+    - Slugma -> Magcargo: 38 -> 30
+    - Remoraid -> Octillery: 25 -> 30
+    - Houndour -> Houndoom: 24 -> 30
+    - Phanpy -> Donphan: 25 -> 30
+    - Poochyena -> Mightyena: 18 -> 20
+    - Aron -> Lairon: 32 -> 28
+    - Lairon -> Aggron: 42 -> 38
+    - Lileep -> Cradily: 40 -> 35
+    - Anorith -> Armaldo: 40 -> 35
+    - Snorunt -> Glalie: 40 -> 35
 
 ## Field
 
@@ -115,3 +141,4 @@ All credits for the decompilation efforts lie with the contributors of pokeemera
 - A new Water Stone has been added to Route 114 near the Persim Berries (requires Surf)
 - Bottle Caps can be bought at the Battle Frontier for 5BP and 20BP for silver and gold caps, respectively. Use them in the house to the left of the Battle Tower
 - Ability Capsules (shortened to ABILITY POD) can be found in most Poké Marts
+- Prism Scales (and the other evolutionary items: Metal Coat, King's Rock, Upgrade, Deep Sea Tooth/Scale) can be bought at the Battle Frontier, and a free Prism Scale is given for winning a Beauty contest

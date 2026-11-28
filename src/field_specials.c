@@ -2322,7 +2322,7 @@ void ShowScrollableMultichoice(void)
         break;
     case SCROLL_MULTI_BF_EXCHANGE_CORNER_HOLD_ITEM_VENDOR:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
-        task->tNumItems = 12;
+        task->tNumItems = 18;
         task->tLeft = 14;
         task->tTop = 1;
         task->tWidth = 15;
@@ -2471,7 +2471,13 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_MentalHerb12BP,
         gText_BrightPowder24BP,
         gText_ChoiceBand24BP,
-        gText_KingsRock24BP,
+        gText_KingsRock5BP,
+        gText_DragonScale5BP,
+        gText_MetalCoat5BP,
+        gText_DeepSeaTooth5BP,
+        gText_DeepSeaScale5BP,
+        gText_Upgrade5BP,
+        gText_PrismScale5BP,
         gText_FocusBand24BP,
         gText_ScopeLens24BP,
         gText_SilverCap5BP,
