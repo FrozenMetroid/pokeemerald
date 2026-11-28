@@ -74,6 +74,7 @@
 #include "constants/party_menu.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
+#include "constants/tms_hms.h"
 
 #include "senate_config.h"
 
@@ -2615,6 +2616,7 @@ static void SetPartyMonSelectionActions(struct Pokemon *mons, u8 slotId, u8 acti
 static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
 {
     u8 i, j;
+    bool8 fieldMoveAdded[FIELD_MOVES_COUNT] = {FALSE};
 
     sPartyMenuInternal->numActions = 0;
     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, MENU_SUMMARY);
@@ -2625,9 +2627,13 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
     {
         for (j = 0; sFieldMoves[j] != FIELD_MOVES_COUNT; j++)
         {
-            if (GetMonData(&mons[slotId], i + MON_DATA_MOVE1) == sFieldMoves[j])
+            if (!fieldMoveAdded[j]
+                && (GetMonData(&mons[slotId], i + MON_DATA_MOVE1) == sFieldMoves[j]
+                    || ((sFieldMoves[j] == MOVE_FLASH) && (CanMonLearnTMHM(&mons[slotId], HM_FLASH)))
+                    || ((sFieldMoves[j] == MOVE_FLY) && (CanMonLearnTMHM(&mons[slotId], HM_FLY)))))
             {
                 AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
+                fieldMoveAdded[j] = TRUE;
                 break;
             }
         }

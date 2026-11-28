@@ -1807,6 +1807,11 @@
 	SET_SINGLE_IV = 2
 	SET_ALL_IVS = 3
 
+	@ checks if any of the player's party pokemon can learn a TM/HM
+	.macro checktmhmcompatibility tmhm:req
+	.byte SCR_OP_CHECKTMHMCOMPATIBILITY
+	.2byte \tmhm
+	.endm
 
 @ Supplementary
 

@@ -8424,7 +8424,9 @@ const union {
         .SECRET_POWER = TRUE,
         .REST = TRUE,
         .ATTRACT = TRUE,
+        .STRENGTH = TRUE,
         .FLASH = TRUE,
+        .ROCK_SMASH = TRUE,
     } },
 
     [SPECIES_LUNATONE] = { .learnset = {

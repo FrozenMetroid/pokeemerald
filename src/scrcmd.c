@@ -2379,3 +2379,25 @@ bool8 ScrCmd_bottlecapaction(struct ScriptContext *ctx)
     }
     return FALSE;
 }
+
+// find the first pokemon in the party that is compatible with the TM/HM
+bool8 ScrCmd_checktmhmcompatibility(struct ScriptContext *ctx)
+{
+    s32 i;
+
+    u16 tmhm = VarGet(ScriptReadHalfword(ctx));
+    u16 *result = GetVarPointer(VAR_RESULT);
+    
+    *result = 0xFFFF;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (CanMonLearnTMHM(&gPlayerParty[i], tmhm))
+        {
+            *result = i;
+            break;
+        }
+    }
+
+    return FALSE;
+}

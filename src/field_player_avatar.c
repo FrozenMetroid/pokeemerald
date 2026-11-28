@@ -28,6 +28,7 @@
 #include "constants/items.h"
 #include "constants/moves.h"
 #include "constants/songs.h"
+#include "constants/tms_hms.h"
 #include "constants/trainer_types.h"
 
 #define NUM_FORCED_MOVEMENTS 18
@@ -1304,7 +1305,7 @@ bool8 PartyHasMonWithSurf(void)
         {
             if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES) == SPECIES_NONE)
                 break;
-            if (MonKnowsMove(&gPlayerParty[i], MOVE_SURF))
+            if (CanMonLearnTMHM(&gPlayerParty[i], HM_SURF))
                 return TRUE;
         }
     }
