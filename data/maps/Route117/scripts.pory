@@ -30,7 +30,6 @@ Route117_EventScript_RouteSignVerdanturf::
 	end
 
 Route117_EventScript_RouteSignMauville::
-	warp MAP_BATTLE_FRONTIER_EXCHANGE_SERVICE_CORNER, 12, 4
 	msgbox Route117_Text_RouteSignMauville, MSGBOX_SIGN
 	end
 

@@ -1671,44 +1671,46 @@ BattleFrontier_ExchangeServiceCorner_Text_DeepSeaScaleDesc::
 # 836 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 BattleFrontier_ExchangeServiceCorner_Text_UpgradeDesc::
 # 837 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A peculiar box made by SILPH CO.$"
+	.string "A peculiar box made by SILPH CO.\n"
 # 838 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "that can upgrade certain POKéMON.$"
 # 839 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_PrismScaleDesc::
+
 # 840 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A scale that allows certain\n"
+BattleFrontier_ExchangeServiceCorner_Text_PrismScaleDesc::
 # 841 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "POKéMON to evolve.$"
+	.string "A scale that allows certain\n"
 # 842 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "POKéMON to evolve.$"
 # 843 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
+
 # 844 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that occasionally\n"
+BattleFrontier_ExchangeServiceCorner_Text_FocusBandDesc::
 # 845 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "prevents fainting.$"
+	.string "A hold item that occasionally\n"
 # 846 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "prevents fainting.$"
 # 847 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
+
 # 848 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A hold item that raises the\n"
+BattleFrontier_ExchangeServiceCorner_Text_ScopeLensDesc::
 # 849 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "critical-hit rate.$"
+	.string "A hold item that raises the\n"
 # 850 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-
+	.string "critical-hit rate.$"
 # 851 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_SilverCapDesc::
-# 852 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "A valuable cap that is sought\n"
-# 853 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-	.string "after by collectors.$"
-# 854 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 
-# 855 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
-BattleFrontier_ExchangeServiceCorner_Text_GoldCapDesc::
-# 856 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+# 852 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_SilverCapDesc::
+# 853 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "A valuable cap that is sought\n"
+# 854 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "after by collectors.$"
+# 855 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+
+# 856 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+BattleFrontier_ExchangeServiceCorner_Text_GoldCapDesc::
 # 857 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
+	.string "A valuable cap that is sought\n"
+# 858 "data/maps/BattleFrontier_ExchangeServiceCorner/scripts.pory"
 	.string "after by collectors.$"
