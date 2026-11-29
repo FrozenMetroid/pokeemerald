@@ -129,6 +129,7 @@ All credits for the decompilation efforts lie with the contributors of pokeemera
     - Route 114
 
 ### QoL
+- Exp. Share is toggleable and can give experience to every member of the party
 - TMs are infinite
 - Pokémon can relearn moves from the party menu without a Heart Scale.
 - Overworld poison has been removed

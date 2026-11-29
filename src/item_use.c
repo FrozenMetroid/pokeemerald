@@ -670,6 +670,33 @@ void ItemUseOutOfBattle_PowderJar(u8 taskId)
     }
 }
 
+void ItemUseOutOfBattle_ExpShare(u8 taskId)
+{
+    static const u8 sText_ExpShareOn[] = _("The EXP. SHARE was turned on.{PAUSE_UNTIL_PRESS}");
+    static const u8 sText_ExpShareOff[] = _("The EXP. SHARE was turned off.{PAUSE_UNTIL_PRESS}");
+    const u8 *message;
+    u16 sound;
+    u16 flag = FLAG_EXP_SHARE_OFF;
+
+    if (FlagGet(flag)) {
+        FlagClear(flag);
+        message = sText_ExpShareOn;
+        sound = SE_PC_ON;
+    } else {
+        FlagSet(flag);
+        message = sText_ExpShareOff;
+        sound = SE_PC_OFF;
+    }
+
+    PlaySE(sound);
+
+    if (!gTasks[taskId].tUsingRegisteredKeyItem) {
+        DisplayItemMessage(taskId, FONT_NORMAL, message, CloseItemMessage);
+    } else {
+        DisplayItemMessageOnField(taskId, message, Task_CloseCantUseKeyItemMessage);
+    }
+}
+
 void ItemUseOutOfBattle_Berry(u8 taskId)
 {
     if (IsPlayerFacingEmptyBerryTreePatch() == TRUE)
