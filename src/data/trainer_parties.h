@@ -7056,7 +7056,6 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BrendanRoute119Mudkip[] 
 
 static const struct TrainerMonExpanded sParty_BrendanRoute103Treecko[] = {
     {
-    .iv = 0,
     .lvl = 5,
     .species = SPECIES_TORCHIC,
     .heldItem = ITEM_NONE,
@@ -7064,7 +7063,6 @@ static const struct TrainerMonExpanded sParty_BrendanRoute103Treecko[] = {
     .ball = ITEM_POKE_BALL,
     TRAINER_ABILITY_SET(ABILITY_BLAZE),
     .nature = NATURE_HASTY,
-    .status = STATUS1_NONE,
     .ivs = {10, 10, 10, 10, 10, 10},
     .evs = {0, 0, 0, 0, 0, 0},
     }
@@ -7108,7 +7106,6 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BrendanRoute119Treecko[]
 
 static const struct TrainerMonExpanded sParty_BrendanRoute103Torchic[] = {
     {
-    .iv = 0,
     .lvl = 5,
     .species = SPECIES_MUDKIP,
     .heldItem = ITEM_NONE,
@@ -7116,7 +7113,6 @@ static const struct TrainerMonExpanded sParty_BrendanRoute103Torchic[] = {
     .ball = ITEM_POKE_BALL,
     TRAINER_ABILITY_SET(ABILITY_TORRENT),
     .nature = NATURE_DOCILE,
-    .status = STATUS1_NONE,
     .ivs = {10, 10, 10, 10, 10, 10},
     .evs = {0, 0, 0, 0, 0, 0},
     }
@@ -7174,7 +7170,7 @@ static const struct TrainerMonExpanded sParty_MayRoute103Mudkip[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute110Mudkip[] = {
+static const struct TrainerMonExpanded sParty_MayRoute110Mudkip[] = {
     {
     .iv = 50,
     .lvl = 18,
@@ -7192,7 +7188,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute110Mudkip[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute119Mudkip[] = {
+static const struct TrainerMonExpanded sParty_MayRoute119Mudkip[] = {
     {
     .iv = 100,
     .lvl = 29,
@@ -7212,7 +7208,6 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute119Mudkip[] = {
 
 static const struct TrainerMonExpanded sParty_MayRoute103Treecko[] = {
     {
-    .iv = 0,
     .lvl = 5,
     .species = SPECIES_TORCHIC,
     .heldItem = ITEM_NONE,
@@ -7220,13 +7215,12 @@ static const struct TrainerMonExpanded sParty_MayRoute103Treecko[] = {
     .ball = ITEM_POKE_BALL,
     TRAINER_ABILITY_SET(ABILITY_BLAZE),
     .nature = NATURE_HASTY,
-    .status = STATUS1_NONE,
     .ivs = {10, 10, 10, 10, 10, 10},
     .evs = {0, 0, 0, 0, 0, 0},
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute110Treecko[] = {
+static const struct TrainerMonExpanded sParty_MayRoute110Treecko[] = {
     {
     .iv = 50,
     .lvl = 18,
@@ -7244,7 +7238,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute110Treecko[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute119Treecko[] = {
+static const struct TrainerMonExpanded sParty_MayRoute119Treecko[] = {
     {
     .iv = 100,
     .lvl = 29,
@@ -7278,7 +7272,7 @@ static const struct TrainerMonExpanded sParty_MayRoute103Torchic[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute110Torchic[] = {
+static const struct TrainerMonExpanded sParty_MayRoute110Torchic[] = {
     {
     .iv = 50,
     .lvl = 18,
@@ -7296,7 +7290,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute110Torchic[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRoute119Torchic[] = {
+static const struct TrainerMonExpanded sParty_MayRoute119Torchic[] = {
     {
     .iv = 100,
     .lvl = 29,
@@ -8102,29 +8096,53 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Macey[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BrendanRustboroTreecko[] = {
+static const struct TrainerMonExpanded sParty_BrendanRustboroTreecko[] = {
     {
-    .iv = 25,
     .lvl = 13,
     .species = SPECIES_LOTAD,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_ASTONISH, MOVE_BUBBLE, MOVE_ABSORB, MOVE_NATURE_POWER},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_RAIN_DISH),
+    .nature = NATURE_MODEST,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {15, 0, 0, 0, 15, 0},
     },
     {
-    .iv = 50,
     .lvl = 15,
     .species = SPECIES_TORCHIC,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_SCRATCH, MOVE_SAND_ATTACK, MOVE_EMBER, MOVE_PECK},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_BLAZE),
+    .nature = NATURE_HASTY,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 20, 0, 20, 20, 0},
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BrendanRustboroMudkip[] = {
+static const struct TrainerMonExpanded sParty_BrendanRustboroMudkip[] = {
     {
-    .iv = 25,
     .lvl = 13,
     .species = SPECIES_WINGULL,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_WATER_GUN, MOVE_GUST, MOVE_SUPERSONIC, MOVE_GROWL},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_KEEN_EYE),
+    .nature = NATURE_BOLD,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 0, 0, 10, 10, 0},
     },
     {
-    .iv = 50,
     .lvl = 15,
     .species = SPECIES_TREECKO,
+    .heldItem = ITEM_ORAN_BERRY,
+    .moves = {MOVE_ABSORB, MOVE_LEER, MOVE_BULLET_SEED, MOVE_QUICK_ATTACK},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_OVERGROW),
+    .nature = NATURE_ADAMANT,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 20, 0, 20, 20, 0},
     }
 };
 
@@ -8198,29 +8216,53 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Jonathan[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_BrendanRustboroTorchic[] = {
+static const struct TrainerMonExpanded sParty_BrendanRustboroTorchic[] = {
     {
-    .iv = 25,
     .lvl = 13,
-    .species = SPECIES_SLUGMA,
+    .species = SPECIES_TORKOAL,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_EMBER, MOVE_WITHDRAW, MOVE_SMOG, MOVE_NONE},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_WHITE_SMOKE),
+    .nature = NATURE_BOLD,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 0, 15, 0, 15, 0},
     },
     {
-    .iv = 50,
     .lvl = 15,
     .species = SPECIES_MUDKIP,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_TACKLE, MOVE_ROCK_THROW, MOVE_WATER_GUN, MOVE_MUD_SLAP},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_TORRENT),
+    .nature = NATURE_DOCILE,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {20, 20, 0, 0, 20, 0},
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRustboroMudkip[] = {
+static const struct TrainerMonExpanded sParty_MayRustboroMudkip[] = {
     {
-    .iv = 25,
     .lvl = 13,
     .species = SPECIES_WINGULL,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_WATER_GUN, MOVE_GUST, MOVE_SUPERSONIC, MOVE_GROWL},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_KEEN_EYE),
+    .nature = NATURE_BOLD,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 0, 0, 10, 10, 0},
     },
     {
-    .iv = 50,
     .lvl = 15,
     .species = SPECIES_TREECKO,
+    .heldItem = ITEM_ORAN_BERRY,
+    .moves = {MOVE_ABSORB, MOVE_LEER, MOVE_BULLET_SEED, MOVE_QUICK_ATTACK},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_OVERGROW),
+    .nature = NATURE_ADAMANT,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 20, 0, 20, 20, 0},
     }
 };
 
@@ -9221,7 +9263,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BrendanLilycoveTorchic[]
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayLilycoveMudkip[] = {
+static const struct TrainerMonExpanded sParty_MayLilycoveMudkip[] = {
     {
     .iv = 150,
     .lvl = 31,
@@ -9244,7 +9286,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayLilycoveMudkip[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayLilycoveTreecko[] = {
+static const struct TrainerMonExpanded sParty_MayLilycoveTreecko[] = {
     {
     .iv = 150,
     .lvl = 31,
@@ -9267,7 +9309,7 @@ static const struct TrainerMonNoItemDefaultMoves sParty_MayLilycoveTreecko[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayLilycoveTorchic[] = {
+static const struct TrainerMonExpanded sParty_MayLilycoveTorchic[] = {
     {
     .iv = 150,
     .lvl = 31,
@@ -10541,29 +10583,53 @@ static const struct TrainerMonNoItemDefaultMoves sParty_Cristin1[] = {
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRustboroTreecko[] = {
+static const struct TrainerMonExpanded sParty_MayRustboroTreecko[] = {
     {
-    .iv = 25,
     .lvl = 13,
     .species = SPECIES_LOTAD,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_ASTONISH, MOVE_BUBBLE, MOVE_ABSORB, MOVE_NATURE_POWER},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_RAIN_DISH),
+    .nature = NATURE_MODEST,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {15, 0, 0, 0, 15, 0},
     },
     {
-    .iv = 50,
     .lvl = 15,
     .species = SPECIES_TORCHIC,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_SCRATCH, MOVE_SAND_ATTACK, MOVE_EMBER, MOVE_PECK},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_BLAZE),
+    .nature = NATURE_HASTY,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 20, 0, 20, 20, 0},
     }
 };
 
-static const struct TrainerMonNoItemDefaultMoves sParty_MayRustboroTorchic[] = {
+static const struct TrainerMonExpanded sParty_MayRustboroTorchic[] = {
     {
-    .iv = 25,
     .lvl = 13,
     .species = SPECIES_TORKOAL,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_EMBER, MOVE_WITHDRAW, MOVE_SMOG, MOVE_NONE},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_WHITE_SMOKE),
+    .nature = NATURE_BOLD,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {0, 0, 15, 0, 15, 0},
     },
     {
-    .iv = 50,
     .lvl = 15,
     .species = SPECIES_MUDKIP,
+    .heldItem = ITEM_NONE,
+    .moves = {MOVE_TACKLE, MOVE_ROCK_THROW, MOVE_WATER_GUN, MOVE_MUD_SLAP},
+    .ball = ITEM_POKE_BALL,
+    TRAINER_ABILITY_SET(ABILITY_TORRENT),
+    .nature = NATURE_DOCILE,
+    .ivs = {10, 10, 10, 10, 10, 10},
+    .evs = {20, 20, 0, 0, 20, 0},
     }
 };
 

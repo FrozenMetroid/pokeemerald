@@ -135,6 +135,7 @@ All credits for the decompilation efforts lie with the contributors of pokeemera
 - Pokémon with the Ability Harvest will grant one additional Berry when they are the first Pokémon in the party when collecting Berries (CalcBerryYieldInternal)
 - Decreased the cost of coins from the Game Corner to reduce the grinding
 - A new NPC in the Daycare will allow you to change your Pokémon's nature like nature mints
+- Vitamins can now give up to 252 EVs rather than 100
 
 ### Items
 - A clerk on the second floor of the department store now sells evolution stones and the Linking Cord (used to evolve Haunter, Kadabra, Machoke, and Graveler)
